@@ -1,0 +1,23 @@
+- **Windows**
+  - Download and extract `ClassicMinimap-Windows.zip`.
+  - Close Kingdom Classic.
+  - Run `install-windows.cmd` and select the Kingdom installation folder.
+  - Launch Kingdom Classic through Steam.
+- **Linux**
+  - Download and extract `ClassicMinimap-Linux.zip`.
+  - Install the .NET 8 runtime.
+  - Close Kingdom Classic.
+  - Run `bash linux.sh install` from the extracted folder. For a custom Steam library, add the Kingdom installation folder as an argument.
+  - Launch Kingdom Classic through Steam.
+- **Linux startup fix**
+  - Open Steam → Kingdom Classic → Properties → General.
+  - Add `"/absolute/path/to/launch-linux.sh" %command%` to Launch Options.
+  - Replace the path with the actual location of the extracted launcher.
+  - Keep `launch-linux.sh` and `libunity-classic-compat.so` together.
+  - Launch the game through Steam.
+- **Controls**
+  - Press **F8** to hide or show the minimap.
+  - Exploration saves automatically with your campaign.
+- **Uninstall**
+  - Close the game.
+  - Run `uninstall-windows.cmd` on Windows or `bash linux.sh uninstall` on Linux.

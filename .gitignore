@@ -1,0 +1,6 @@
+.env
+.env.*
+.directory
+__pycache__/
+*.pyc
+test-artifacts/
